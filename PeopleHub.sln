@@ -1,0 +1,67 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B9E7BF07-46E1-4AB1-9220-DE9774C7F74E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "modules", "modules", "{A8875100-5269-4766-A417-881843281138}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D5257E32-0F3E-4A48-B929-BA06BBD18A8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeopleHub.SharedKernel", "src\PeopleHub.SharedKernel\PeopleHub.SharedKernel.csproj", "{4C4D5054-A8DD-484B-A882-95DC2182A1DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeopleHub.Api", "src\PeopleHub.Api\PeopleHub.Api.csproj", "{FE644274-D348-4587-9885-A2D17D9D8EE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeopleHub.Modules.CoreHr.Contracts", "src\Modules\CoreHr\PeopleHub.Modules.CoreHr.Contracts\PeopleHub.Modules.CoreHr.Contracts.csproj", "{B5C6D866-08B6-4026-B6F1-B39E889B0AF3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeopleHub.Modules.CoreHr", "src\Modules\CoreHr\PeopleHub.Modules.CoreHr\PeopleHub.Modules.CoreHr.csproj", "{343F180C-2BA9-4526-BF7D-D0A6764DBD69}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeopleHub.Modules.Auth", "src\Modules\Auth\PeopleHub.Modules.Auth\PeopleHub.Modules.Auth.csproj", "{AC1ED401-CF8C-4111-B6C6-D5F2D4498866}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeopleHub.Tests", "tests\PeopleHub.Tests\PeopleHub.Tests.csproj", "{BE5EA549-5603-4EAA-85F0-84CF2C37F5BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C4D5054-A8DD-484B-A882-95DC2182A1DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C4D5054-A8DD-484B-A882-95DC2182A1DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C4D5054-A8DD-484B-A882-95DC2182A1DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C4D5054-A8DD-484B-A882-95DC2182A1DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE644274-D348-4587-9885-A2D17D9D8EE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE644274-D348-4587-9885-A2D17D9D8EE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE644274-D348-4587-9885-A2D17D9D8EE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE644274-D348-4587-9885-A2D17D9D8EE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5C6D866-08B6-4026-B6F1-B39E889B0AF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5C6D866-08B6-4026-B6F1-B39E889B0AF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5C6D866-08B6-4026-B6F1-B39E889B0AF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5C6D866-08B6-4026-B6F1-B39E889B0AF3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{343F180C-2BA9-4526-BF7D-D0A6764DBD69}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{343F180C-2BA9-4526-BF7D-D0A6764DBD69}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{343F180C-2BA9-4526-BF7D-D0A6764DBD69}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{343F180C-2BA9-4526-BF7D-D0A6764DBD69}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC1ED401-CF8C-4111-B6C6-D5F2D4498866}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC1ED401-CF8C-4111-B6C6-D5F2D4498866}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC1ED401-CF8C-4111-B6C6-D5F2D4498866}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC1ED401-CF8C-4111-B6C6-D5F2D4498866}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE5EA549-5603-4EAA-85F0-84CF2C37F5BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE5EA549-5603-4EAA-85F0-84CF2C37F5BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE5EA549-5603-4EAA-85F0-84CF2C37F5BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE5EA549-5603-4EAA-85F0-84CF2C37F5BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A8875100-5269-4766-A417-881843281138} = {B9E7BF07-46E1-4AB1-9220-DE9774C7F74E}
+		{4C4D5054-A8DD-484B-A882-95DC2182A1DC} = {B9E7BF07-46E1-4AB1-9220-DE9774C7F74E}
+		{FE644274-D348-4587-9885-A2D17D9D8EE3} = {B9E7BF07-46E1-4AB1-9220-DE9774C7F74E}
+		{B5C6D866-08B6-4026-B6F1-B39E889B0AF3} = {A8875100-5269-4766-A417-881843281138}
+		{343F180C-2BA9-4526-BF7D-D0A6764DBD69} = {A8875100-5269-4766-A417-881843281138}
+		{AC1ED401-CF8C-4111-B6C6-D5F2D4498866} = {A8875100-5269-4766-A417-881843281138}
+		{BE5EA549-5603-4EAA-85F0-84CF2C37F5BC} = {D5257E32-0F3E-4A48-B929-BA06BBD18A8D}
+	EndGlobalSection
+EndGlobal

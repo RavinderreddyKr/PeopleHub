@@ -1,0 +1,40 @@
+# Local development stack: PostgreSQL 16 + the API.
+#   docker compose up -d --build
+#   ./scripts/dev-seed.sh          (loads the two demo companies)
+#   cd web && npm install && npm run dev   ->  http://localhost:5173
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/bootstrap.sql:/bootstrap/bootstrap.sql:ro
+      - ./db/docker-init.sh:/docker-entrypoint-initdb.d/10-init.sh:ro
+      - ./db:/db:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d peoplehub"]
+      interval: 5s
+      retries: 20
+
+  api:
+    build:
+      context: .
+      dockerfile: src/PeopleHub.Api/Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:5080
+      ConnectionStrings__App: Host=db;Port=5432;Database=peoplehub;Username=peoplehub_app;Password=app_dev_password
+      ConnectionStrings__Owner: Host=db;Port=5432;Database=peoplehub;Username=peoplehub_owner;Password=owner_dev_password
+      Database__MigrateOnStartup: "true"
+    ports:
+      - "5080:5080"
+
+volumes:
+  pgdata:
